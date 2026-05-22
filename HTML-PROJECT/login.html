@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table align="center" cellpadding="15">
+        <tr>
+            <th> <a href="home.html"> My Home </a> </th>
+            <th> <a href="service.html"> Our service </a> </th>
+            <th> <a href="contact.html"> Contact Us </a> </th>
+            <th> <a href="register.html"> Create Account </a> </th>
+            <th> <a href="login.html"> Login </a> </th>
+        </tr>
+    </table>
+    <hr color="darkcyan" size="5"/>
+
+    <form method="get" action="usercheck.php">
+        <table align="center" cellpadding="15" bgcolor="lightgreen">
+            <caption>
+                <h1> Login </h1>
+                <font color="red"> * Marked fields are mandatory </font>
+            </caption>
+            <tr>
+                <th> E-mail Id <font color="red">  * </th>
+                <td> <input type="email" Placeholder="enter email id" Size="40" name="myemail" required/> </td>
+       </tr>
+       <tr>
+        <th> Password <font color="red"> * </th>
+        <td> <input type="password" Placeholder="enter your password" Size="40" name="mypass" required /> </td>
+       </tr>
+       <tr>
+        <th colspan="2">
+            <button type="submit"> Login </button>
+            <button type="reset">  Reset </button>
+        </th>
+       </tr>
+        </table>  
+      </form>
+</body>
+</html>

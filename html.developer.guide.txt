@@ -1,0 +1,181 @@
+
+HTML - Hypertext Markup language.
+       the html has collections of pre-defined tags.
+       it use to create basic structure of webpage.
+       the html tags to collect inpuut from user and use to display output to user via web browser.
+       html tags has limited property and values. due to this limitation css required and js is required.
+
+How it work?
+     responsive webpage = HTML(tags)+ CSS(PROPERTY and values)
+
+     Responsive webpage?
+      ->those webpage that fit in all size of screen.
+
+HTML Tags ?
+     <> open tag
+     </> close tag
+
+Type of tag in html ?
+    1. input tags
+    2. output tags
+
+structure of html tags
+    1.dependent tag / paired tag
+        example
+             <html>
+                 <head></head/>
+                 <body></body>
+             </html>
+     note - if the tag open and close seprate 
+     ---------------------------------------------------
+    2.independent tag / unpaired tag
+         example
+              <br>
+              <img>
+              <hr>
+     note - if the tag has only open.
+     React JSX Do not support independent tag
+     -----------------------------------------------------
+
+    3. self closing tag
+          example
+            <br/>
+            <img/>
+            <hr/>
+
+Behavior of html tag?
+     1. block level tag
+         --> it print result in new line by default .
+     2. inline tag 
+          --> it print result in same line(side by side)
+
+------- the 7 important points thst we should know before any code example----
+      1. input tag
+      2. output tag
+      3. dependent/ paired tags
+      4. independenttags / unpaired tags 
+      5. self closingtags
+      6. blocklevel tags
+      7. inline tags
+---------------------------------------------------------------------
+The valid extension of html document
+     .html - good for SEO/ Digital Marketing / webpage promotions
+     .htm
+-------------------------------------------------------------------------
+
+h1 to h6 - it called heading tag. 
+        it create headline of webpage. 
+        every page h1 is required 1 time for main page heading 
+        it improve user experience and google search visiblity. 
+
+-------------------------------------------------------------------------------
+    p - tag use to display text data in webpage.
+        each p tag should not container more than 5 lines. it is good for maintain content visiblity. 
+-------------------------------------------------------------------------------
+    How to link pages in html 
+        <a href="file / path" target="" title=""> Text To Click </a> 
+
+        a - is name of tag called anchor tag 
+        href - it is name of attribute, it set path for next page 
+        target - it define, that next page will open but where 
+                as - 
+                target="_self"
+                target="_new"
+                target="_blank"
+                target="_parent"
+                target="_child"
+                target="userdefined"
+-------------------------------------------------------------------------------
+    type of list in html ?
+        1. UL - unorder list - 4 type
+            type="disc"
+            type="square"
+            type="circle"
+            type="none"
+
+        2. OL - order list - 5 type 
+            type="1" 
+            type="A"
+            type="a"
+            type="I"
+            type="i"
+
+        3. DL - definition list - no type
+            ->dt - definition title (it display title of contents)
+            ->dd - definition details (it display details about contents)
+-------------------------------------------------------------------------------
+    Table in html 
+        1. method 
+           Structure 
+              =>table 
+                   ->caption 
+                   ->tr (table row)
+                        ->th(table heading)
+                        ->td(table data)
+        2. method 
+            Structure
+                =>table 
+                    ->thead - it cover upper part of table
+                        ->tr 
+                            ->th 
+                    ->tbody - it cover middle / data part of table 
+                        ->tr 
+                            ->td 
+                    ->tfoot - it cover bottom part of table 
+                        ->tr 
+                            ->th 
+    Property in table 
+        ->align - left, right, center 
+        ->valign - top, middle, bottom 
+        ->border - 
+        ->bordercolor - 
+        ->cellpadding - it apply space inside th, td 
+        ->cellspacing - it apply space outside th, td 
+        ->colspan - it combine space of 2 or more th or td - left to right 
+        ->rowspan - it combine space of 2 or more tr - top to bottom 
+        ->bgcolor 
+        ->height 
+        ->width
+
+
+
+---------------------------------------------------------------------
+       List of input tags.
+     1.text 
+     2. number
+     3. email
+     4. password
+     5. textarea 
+     6. select 
+     7. checkbox
+     8. radio
+     9. file
+     10. date
+     11. button 
+        -> submit
+        -> reset
+        -> button 
+
+List of property in input tags 
+       -> placeholder - it is for input guidance 
+       -> maxlength - it set limit of input (text,password,email,textarea)
+       -> size       - it resize the width (text,email,password)
+       -> name       - it create container that hold value given by user , and it pass to backend
+       -> required  -   it use to create input field as mandatory 
+       -> tabindex  -   it set sequence for cursoe movement 
+       -> value     - it display the default value in input element
+       -> readonly -   it make input element readonly, but still value cal pass to backend
+       ->disabled  - it make input
+
+
+       form - it is parent tag of all input tag
+           action - it use to set path of backend url / server where current form data should get submitted
+           method - it set type of communication - secure or unsceure , it has following type 
+               1. get - it pass data via url and fully visible.(it is unsecure communication)
+               2. post - it send and receive data in hidden. ( it is fully secured )
+               3. put  - it send request to server to update modified and non modified all value.
+               4. patch - it send request to sever to updated only modified value.
+               5. delete - it send request to server to delete specific value 
+contacat.html
+
+

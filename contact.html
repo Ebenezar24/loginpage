@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Contact Us </title>
+</head>
+<body background="black">
+    <table align="center" cellpadding="15">
+        <tr> 
+            <th> <font size="7" color="white"> User Management </font></th>
+            <th> <a href="contact.html"> Contact Us </a> </th>
+            <th> <a href="register.html"> Create Account </a> </th>
+            <th> <a href="login.html"> Login </a> </th>
+        </tr>
+    </table> 
+    <hr color="white" size="5"/>
+    <form action="savecontact.py" method="get">
+    <form>
+        <table align="center" cellpadding="15" bgcolor="peach">
+
+            <caption>
+                <h1> Contact Us </h1>
+            </caption>
+            <tr>
+                <th> Application No </th>
+                <td> <input type="number" namr="appno" value="545857555" disabled/> </td>
+            </tr>
+
+            <tr>
+                <th> Full Name </th>
+                <td> <input type="text" placeholder="enter your name" name="fname" tabindex="1" maxlength="15"/> </td>
+            </tr>
+
+            <tr>
+                <th> Mobile no </th>
+                <td> <input type="number" placeholder="enter your mobile no" name="mobile no" tabindex="2" /></td>
+            </tr>
+
+            <tr>
+                <th> e-Mail id </th>
+                <td> <input type="email" placeholder="enter your email id" name="email id"/> </td>
+            </tr>
+
+            <tr>
+                <th> Your city </th>
+                <td>
+                    <select name="city">
+                        <option>---------Choose--------</option>
+                        <option> Bangalore </option>
+                        <option> Mumbai </option>
+                        <option> Chennai </option>
+                    </select>
+                </td>
+            </tr>
+            <tr> 
+                <th> Message </th>
+                <td> <textarea name="message" placeholder="enter your Message in max 100 chars" rows="10" cols="40" tabindex="3" maxlength="100"></textarea> </td>
+            </tr>
+            <tr>
+                <th colspan="2"> 
+                    <button type="submit" tabindex="4"> Send Message </button>
+                    <button type="Reset"> clear All </button>
+                </th>
+            </tr>
+
+        </table>
+    </form>
+</body>
+</html>

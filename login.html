@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+</head>
+
+<body bgcolor="skyblue">
+
+    <table align="center" cellpadding="15">
+        <tr>
+            <th>
+                <font size="7" color="orange">User Management</font>
+            </th>
+
+            <th><a href="contact.html">Contact Us</a></th>
+            <th><a href="register.html">Create Account</a></th>
+            <th><a href="login.html">Login</a></th>
+        </tr>
+    </table>
+
+    <hr color="grey" size="5"/>
+
+    <form onsubmit="return showMessage()">
+
+        <table align="center" cellpadding="15" bgcolor="lightgreen">
+
+            <caption>
+                <h1>Login</h1>
+                <font color="red">* Marked fields are mandatory</font>
+            </caption>
+
+            <tr>
+                <th>
+                    E-mail Id <font color="red">*</font>
+                </th>
+
+                <td>
+                    <input type="email"
+                           placeholder="Enter email id"
+                           size="40"
+                           name="myemail"
+                           required />
+                </td>
+            </tr>
+
+            <tr>
+                <th>
+                    Password <font color="red">*</font>
+                </th>
+
+                <td>
+                    <input type="password"
+                           placeholder="Enter your password"
+                           size="40"
+                           name="mypass"
+                           required />
+                </td>
+            </tr>
+
+            <tr>
+                <th colspan="2">
+                    <button type="submit">Login</button>
+                    <button type="reset">Reset</button>
+                </th>
+            </tr>
+
+        </table>
+
+    </form>
+
+    <script>
+
+        function showMessage()
+        {
+            alert("Login Successful");
+            return false;
+        }
+
+    </script>
+
+</body>
+</html>

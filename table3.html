@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Table in HTML </title>
+</head>
+<body>
+   <h1 align="center"> Table,rowspan,colspan </h1>
+   <table align="center" cellpadding="15" cellspacing="0" border="1">
+    <thead>
+        <tr bgcolor="orange">
+            <th> Sl No </th>
+            <th> Employee Name </th>
+            <th> Departament </th>
+            <th> Salary </th>
+            <th> City </th>
+            <th> Reporting To </th>
+            <th> Branch </th>
+            <th> Mode of Work </th>
+            <th> Center Head </th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td> 01 </td>
+            <td> George </td>
+            <td> Marketing </td>
+            <td> 12000 </td>
+            <td> Bangalore </td>
+            <td rowspan="3">Saran T </td>
+            <td rowspan="6" valign="middle"> Delhi</td>
+            <td rowspan="3"> WFH</td>
+            <td rowspan="6" bgcolor="skyblue">
+                <h3 align="center"> Mr Alex T </h3>
+                <table cellpadding="10">
+                    <tr>
+                        <th> Full Name </th>
+                        <td> Mr Alex T</td>
+                    </tr>
+                    <tr>
+                        <th> Mobile No</th>
+                        <td> 9858568655</td>
+                    </tr>
+                    <tr>
+                        <th> E-mail</th>
+                        <td> alext22@gmail.com</td>
+                    </tr>
+                    <tr>
+                        <th> Cabin Address</th>
+                        <td> Cabin no124, 3rd floor, building 27, Whitefield branch </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <tr> 
+            <td> 02 </td>
+            <td> Praveen </td>
+            <td> IT </td>
+            <td> 15000 </td>
+            <td> Delhi </td>
+        </tr>
+        <tr>
+            <td> 03 </td>
+            <td> Ajith </td>
+            <td> HR </td>
+            <td> 19000 </td>
+            <td> Mumbai </td>
+        </tr>
+        <tr>
+            <td> 04 </td>
+            <td> Manju </td>
+            <td> Accoutant </td>
+            <td> 16000 </td>
+            <td> Hyderabad </td>
+            <td> Ramesh </td>
+            <td rowspan="3"> WFO </td>
+        </tr>
+        <tr>
+            <td> 05 </td>
+            <td> Gowtham </td>
+            <td> sales </td>
+            <td colspan="3" align="center"> 25000 </td>
+            
+        </tr>
+        <tr>
+            <td> 06 </td>
+            <td> Prem </td>
+            <td> Collection </td>
+            <td> 42000 </td>
+            <td> chennai </td>
+            <td> Darshan </td>
+        </tr>
+         
+    </tbody>
+    <tfoot>
+        <tr bgcolor="green">
+            <th> Sl No </th>
+            <th> Employee Name </th>
+            <th> Departament </th>
+            <th> Salary </th>
+            <th> City </th>
+            <th> Reporting To </th>
+            <th> Branch </th>
+            <th> Mode of Work </th>
+            <th> Center Head </th>
+        </tr>
+    </tfoot>
+
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table align="center" cellpadding="15">
+        <tr> 
+            <th> <font size="7" color="orange"> User Management </font></th>
+            <th> <a href="contact.html"> Contact Us </a> </th>
+            <th> <a href="register.html"> Create Account </a> </th>
+            <th> <a href="login.html"> Login </a> </th>
+        </tr>
+    </table> 
+    <hr color="grey" size="5"/>
+    <form onsubmit="return showMessage()"> 
+        <table align="center" cellpadding="15">
+            <caption>
+                <h1> Create Account </h1>
+            </caption>
+            <tr>
+                <th> First Name</th>
+                <td> <input type="text"/></td>
+                <th> Last Name </th>
+                <td> <input type="text"/></td>
+            </tr>
+
+            <tr> 
+                <th> Mobile No </th>
+                <td> <input type="number"/> </td>
+                <th> E-mail id </th>
+                <td> <input type="email"/> </td>
+            </tr>
+            <tr>
+                <th> Password </th>
+                <td> <input type="password"/></td>
+                <th> Confirm Password </th>
+                <td> <input type="password"/></td>
+
+            </tr>
+            <tr>
+                <th> Date of birth </th>
+                <td> <input type="date"/> </td>
+                <th> Gender </th>
+                <td>
+                    <input type="radio"name="gender" value="Male"/> Male
+                    <input type="radio"name="gender" value="FeMale"/> FeMale
+                </td>
+            </tr>
+            <tr>
+                <th> Education </th>
+                <td>  
+                <select>
+                    <option>-----choose-----</option>
+                    <option> MCA</option>
+                    <option> M.Tech </option>
+                    <option> B.Tech </option>
+                    <option> BCA </option>
+                    <option> Other </option>
+                </select>
+            </td>
+            <th> Passing Year </th>
+            <td> <input type="number"/> </td>
+            </tr>
+            <tr>
+                <th> Hobbies </th>
+                <td colspan="3"> 
+                    <input type="checkbox" disabled  checked/> Reading
+                    <input type="checkbox" checked/> Story Writing
+                    <input type="checkbox"/> Swimming 
+                </td>
+            </tr>
+            <tr>
+                <th> Full Address </th>
+                <td colspan="3">
+                    <textarea rows="7" cols="75"></textarea>
+                </td>
+            </tr>
+            <tr>
+                <th> Profile photo</th>
+                <td colspan="3"> <input type="file"/>
+                </td> 
+                       </tr>
+                       <tr>
+                        <th colspan="4">
+                            <button type="Submit"> Submit </button>
+                            <button type="Reset"> Reset </button>            
+                        </th>
+                       </tr>
+        </table>
+    </form>
+    <script>
+
+        function showMessage()
+        {
+            alert("Account created successfully");
+            return false;
+        }
+
+    </script>
+</body>
+</html>
